@@ -1,0 +1,1 @@
+[Very basic way to deal to random access files in Java](https://docs.oracle.com/javase/8/docs/api/java/io/RandomAccessFile.html#writeInt-int-)
